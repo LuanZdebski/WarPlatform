@@ -1,0 +1,5066 @@
+fileFormatVersion: 2
+guid: ca7bb8eb8ef8e9b4db37f64548fbb8a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6595276011548530511
+    second: Soldado_0
+  - first:
+      213: 16117650241080079
+    second: Soldado_1
+  - first:
+      213: -2436033761141283151
+    second: Soldado_2
+  - first:
+      213: -7347538521376932079
+    second: Soldado_3
+  - first:
+      213: -5850606007928416951
+    second: Soldado_4
+  - first:
+      213: -8706632013860162213
+    second: Soldado_5
+  - first:
+      213: 1638045668521076512
+    second: Soldado_6
+  - first:
+      213: -4197738834721797733
+    second: Soldado_7
+  - first:
+      213: -50602053036725370
+    second: Soldado_8
+  - first:
+      213: -6995796393064419199
+    second: Soldado_9
+  - first:
+      213: 5759735652856374439
+    second: Soldado_10
+  - first:
+      213: 8693673578195190118
+    second: Soldado_11
+  - first:
+      213: 7355354942801786850
+    second: Soldado_12
+  - first:
+      213: -6597649654613747173
+    second: Soldado_13
+  - first:
+      213: -6503961933108061528
+    second: Soldado_14
+  - first:
+      213: 8624731436940254363
+    second: Soldado_15
+  - first:
+      213: -5485085425750779534
+    second: Soldado_16
+  - first:
+      213: -2310920665236355750
+    second: Soldado_17
+  - first:
+      213: -2669177805384216564
+    second: Soldado_18
+  - first:
+      213: 6582677830725738970
+    second: Soldado_19
+  - first:
+      213: -3454910805615318154
+    second: Soldado_20
+  - first:
+      213: -57236023254741005
+    second: Soldado_21
+  - first:
+      213: -3786067196097135075
+    second: Soldado_22
+  - first:
+      213: 5862300832147969975
+    second: Soldado_23
+  - first:
+      213: -3579514341639670620
+    second: Soldado_24
+  - first:
+      213: 82443745314139729
+    second: Soldado_25
+  - first:
+      213: 5903859530468369800
+    second: Soldado_26
+  - first:
+      213: -7023662954794626707
+    second: Soldado_27
+  - first:
+      213: -4523146131259058115
+    second: Soldado_28
+  - first:
+      213: -8337234792007611288
+    second: Soldado_29
+  - first:
+      213: -7645984890876917175
+    second: Soldado_30
+  - first:
+      213: -5706644452798410086
+    second: Soldado_31
+  - first:
+      213: -6775432864654014853
+    second: Soldado_32
+  - first:
+      213: 3530681142088261656
+    second: Soldado_33
+  - first:
+      213: -7443627406831637315
+    second: Soldado_34
+  - first:
+      213: 2183087894380454896
+    second: Soldado_35
+  - first:
+      213: -7144784714043911720
+    second: Soldado_36
+  - first:
+      213: 556102803436688187
+    second: Soldado_37
+  - first:
+      213: -3376141155229843619
+    second: Soldado_38
+  - first:
+      213: 1318850693577020844
+    second: Soldado_39
+  - first:
+      213: -1480965026551395636
+    second: Soldado_40
+  - first:
+      213: 4617217927634115017
+    second: Soldado_41
+  - first:
+      213: -4657721533682221548
+    second: Soldado_42
+  - first:
+      213: 5164426955395582171
+    second: Soldado_43
+  - first:
+      213: 4286197279346640909
+    second: Soldado_44
+  - first:
+      213: 4241866378492357772
+    second: Soldado_45
+  - first:
+      213: -1201731671943955318
+    second: Soldado_46
+  - first:
+      213: -6594000819816492449
+    second: Soldado_47
+  - first:
+      213: 2792219885460502163
+    second: Soldado_48
+  - first:
+      213: 1976502889186309004
+    second: Soldado_49
+  - first:
+      213: -1670523318236497660
+    second: Soldado_50
+  - first:
+      213: 1581783771138828612
+    second: Soldado_51
+  - first:
+      213: -6918608070808125754
+    second: Soldado_52
+  - first:
+      213: 2071556961364455691
+    second: Soldado_53
+  - first:
+      213: -4058198044712078892
+    second: Soldado_54
+  - first:
+      213: 4286691885821432821
+    second: Soldado_55
+  - first:
+      213: 1216313012047995688
+    second: Soldado_56
+  - first:
+      213: 6629704414965381798
+    second: Soldado_57
+  - first:
+      213: -3841708715952443375
+    second: Soldado_58
+  - first:
+      213: 3381927343224567651
+    second: Soldado_59
+  - first:
+      213: -5735290715111295162
+    second: Soldado_60
+  - first:
+      213: 7176974649962653069
+    second: Soldado_61
+  - first:
+      213: 4466582959594276229
+    second: Soldado_62
+  - first:
+      213: -6118114975975161797
+    second: Soldado_63
+  - first:
+      213: 2130215472468239738
+    second: Soldado_64
+  - first:
+      213: 3815067727650071208
+    second: Soldado_65
+  - first:
+      213: 2728166924348805040
+    second: Soldado_66
+  - first:
+      213: 1374827402489901642
+    second: Soldado_67
+  - first:
+      213: 8964302830229150963
+    second: Soldado_68
+  - first:
+      213: -8797397779227947755
+    second: Soldado_69
+  - first:
+      213: 2675078205338111478
+    second: Soldado_70
+  - first:
+      213: 8845840997684554171
+    second: Soldado_71
+  - first:
+      213: 8564726182702443581
+    second: Soldado_72
+  - first:
+      213: -5372820933423081244
+    second: Soldado_73
+  - first:
+      213: 5228267994224870350
+    second: Soldado_74
+  - first:
+      213: 8798414534647874308
+    second: Soldado_75
+  - first:
+      213: -2803001956079047105
+    second: Soldado_76
+  - first:
+      213: -2879140417224560559
+    second: Soldado_77
+  - first:
+      213: -3988368220617916257
+    second: Soldado_78
+  - first:
+      213: -735506734645179342
+    second: Soldado_79
+  - first:
+      213: 6926581274068870049
+    second: Soldado_80
+  - first:
+      213: -8538869498717841812
+    second: Soldado_81
+  - first:
+      213: 8175623239769948910
+    second: Soldado_82
+  - first:
+      213: 5375709034631779269
+    second: Soldado_83
+  - first:
+      213: -3796371183951301766
+    second: Soldado_84
+  - first:
+      213: -4891627256148395630
+    second: Soldado_85
+  - first:
+      213: 2054220463880210037
+    second: Soldado_86
+  - first:
+      213: -3648130962271660853
+    second: Soldado_87
+  - first:
+      213: 226570432486848528
+    second: Soldado_88
+  - first:
+      213: 8969370651882893767
+    second: Soldado_89
+  - first:
+      213: -7386384309840618309
+    second: Soldado_90
+  - first:
+      213: -8546738583894010548
+    second: Soldado_91
+  - first:
+      213: -4002074619929497139
+    second: Soldado_92
+  - first:
+      213: -107335898918872519
+    second: Soldado_93
+  - first:
+      213: -6404088898041601223
+    second: Soldado_94
+  - first:
+      213: 4407002931223712659
+    second: Soldado_95
+  - first:
+      213: 3709750357241124067
+    second: Soldado_96
+  - first:
+      213: -7866396943458406803
+    second: Soldado_97
+  - first:
+      213: -6001646515536141555
+    second: Soldado_98
+  - first:
+      213: -7312836321992131948
+    second: Soldado_99
+  - first:
+      213: 4222708231079749205
+    second: Soldado_100
+  - first:
+      213: -3385916107621343458
+    second: Soldado_101
+  - first:
+      213: -5138284089574694423
+    second: Soldado_102
+  - first:
+      213: -8867165456946201058
+    second: Soldado_103
+  - first:
+      213: 3645314931474887987
+    second: Soldado_104
+  - first:
+      213: -3743916205900945370
+    second: Soldado_105
+  - first:
+      213: 7758755255337116186
+    second: Soldado_106
+  - first:
+      213: -3471511568801504262
+    second: Soldado_107
+  - first:
+      213: 2917067062459012559
+    second: Soldado_108
+  - first:
+      213: 7076984827030870377
+    second: Soldado_109
+  - first:
+      213: -690406371943590218
+    second: Soldado_110
+  - first:
+      213: 3289190285744772332
+    second: Soldado_111
+  - first:
+      213: 501534616566759026
+    second: Soldado_112
+  - first:
+      213: -7622433081967792778
+    second: Soldado_113
+  - first:
+      213: 6445093309016590655
+    second: Soldado_114
+  - first:
+      213: -7354294461536684254
+    second: Soldado_115
+  - first:
+      213: 2176079891520322418
+    second: Soldado_116
+  - first:
+      213: -1777769846856427089
+    second: Soldado_117
+  - first:
+      213: -3386143822281114166
+    second: Soldado_118
+  - first:
+      213: -3110583593570033923
+    second: Soldado_119
+  - first:
+      213: -5877644470103942812
+    second: Soldado_120
+  - first:
+      213: 8714146811360791389
+    second: Soldado_121
+  - first:
+      213: -4555980676769633484
+    second: Soldado_122
+  - first:
+      213: 4143219172289479474
+    second: Soldado_123
+  - first:
+      213: 8609661261056235645
+    second: Soldado_124
+  - first:
+      213: -4707301465729873016
+    second: Soldado_125
+  - first:
+      213: 5980772758178319859
+    second: Soldado_126
+  - first:
+      213: 6720795347928328496
+    second: Soldado_127
+  - first:
+      213: -863650572185383047
+    second: Soldado_128
+  - first:
+      213: 165809861277955395
+    second: Soldado_129
+  - first:
+      213: 3214876483747495996
+    second: Soldado_130
+  - first:
+      213: -9060333472398438108
+    second: Soldado_131
+  - first:
+      213: -3405873907927297897
+    second: Soldado_132
+  - first:
+      213: -996576110393954886
+    second: Soldado_133
+  - first:
+      213: -4592861651141698096
+    second: Soldado_134
+  - first:
+      213: -221414190517215848
+    second: Soldado_135
+  - first:
+      213: 2080842963086924622
+    second: Soldado_136
+  - first:
+      213: -4267527036540341596
+    second: Soldado_137
+  - first:
+      213: -5244158055576777776
+    second: Soldado_138
+  - first:
+      213: 1320278833400060851
+    second: Soldado_139
+  - first:
+      213: 7740462174820981608
+    second: Soldado_140
+  - first:
+      213: -6523100320021207391
+    second: Soldado_141
+  - first:
+      213: 6866425405095536865
+    second: Soldado_142
+  - first:
+      213: -186638268783624934
+    second: Soldado_143
+  - first:
+      213: 5840123956870954672
+    second: Soldado_144
+  - first:
+      213: -2595654612614284848
+    second: Soldado_145
+  - first:
+      213: -3192379901431660337
+    second: Soldado_146
+  - first:
+      213: 7048411672019009394
+    second: Soldado_147
+  - first:
+      213: -3929888733521278236
+    second: Soldado_148
+  - first:
+      213: 1566231951533791895
+    second: Soldado_149
+  - first:
+      213: 1143732558347769886
+    second: Soldado_150
+  - first:
+      213: -2772363360009557701
+    second: Soldado_151
+  - first:
+      213: -433387723062296310
+    second: Soldado_152
+  - first:
+      213: -4686456719738715798
+    second: Soldado_153
+  - first:
+      213: -4973676519839141450
+    second: Soldado_154
+  - first:
+      213: 3282082719459245733
+    second: Soldado_155
+  - first:
+      213: -5405308242473430196
+    second: Soldado_156
+  - first:
+      213: 8039094796544058556
+    second: Soldado_157
+  - first:
+      213: -6289348639305538651
+    second: Soldado_158
+  - first:
+      213: -4296043110939659701
+    second: Soldado_159
+  - first:
+      213: 1166392064411518063
+    second: Soldado_160
+  - first:
+      213: -2930045351374274740
+    second: Soldado_161
+  - first:
+      213: 2248265722759549737
+    second: Soldado_162
+  - first:
+      213: 846805799720041422
+    second: Soldado_163
+  - first:
+      213: -1197673787790302944
+    second: Soldado_164
+  - first:
+      213: 3221710752608319729
+    second: Soldado_165
+  - first:
+      213: 7282739547004632916
+    second: Soldado_166
+  - first:
+      213: 4295339324176074270
+    second: Soldado_167
+  - first:
+      213: 4184113058111660451
+    second: Soldado_168
+  - first:
+      213: 1354477965705001009
+    second: Soldado_169
+  - first:
+      213: 9131132059290071878
+    second: Soldado_170
+  - first:
+      213: 6383619964710339674
+    second: Soldado_171
+  - first:
+      213: -6510396652520422174
+    second: Soldado_172
+  - first:
+      213: -4260709615163479938
+    second: Soldado_173
+  - first:
+      213: -5302279330381033359
+    second: Soldado_174
+  - first:
+      213: -199820687323422715
+    second: Soldado_175
+  - first:
+      213: 1640271549708108035
+    second: Soldado_176
+  - first:
+      213: 8483006275850311447
+    second: Soldado_177
+  - first:
+      213: -7725210970108253594
+    second: Soldado_178
+  - first:
+      213: 8885863586612189417
+    second: Soldado_179
+  - first:
+      213: 5488067158391920241
+    second: Soldado_180
+  - first:
+      213: 2374888148771389643
+    second: Soldado_181
+  - first:
+      213: -7705617415304882223
+    second: Soldado_182
+  - first:
+      213: -2218146203088339635
+    second: Soldado_183
+  - first:
+      213: 1394410520776903059
+    second: Soldado_184
+  - first:
+      213: 6612355889507684723
+    second: Soldado_185
+  - first:
+      213: -215668270472639202
+    second: Soldado_186
+  - first:
+      213: -7333150928298062068
+    second: Soldado_187
+  - first:
+      213: -5354581410975336520
+    second: Soldado_188
+  - first:
+      213: -2626308624599393794
+    second: Soldado_189
+  - first:
+      213: -4682596494755913506
+    second: Soldado_190
+  - first:
+      213: 4281510533879868229
+    second: Soldado_191
+  - first:
+      213: 8395678378802252286
+    second: Soldado_192
+  - first:
+      213: -3947088455849832718
+    second: Soldado_193
+  - first:
+      213: -6910607846211846286
+    second: Soldado_194
+  - first:
+      213: -1882144860728966304
+    second: Soldado_195
+  - first:
+      213: 8534979652760278592
+    second: Soldado_196
+  - first:
+      213: -3617892093084151739
+    second: Soldado_197
+  - first:
+      213: -6862722475709467465
+    second: Soldado_198
+  - first:
+      213: 4566994795451721504
+    second: Soldado_199
+  - first:
+      213: -6352979790930337552
+    second: Soldado_200
+  - first:
+      213: 5885183080805235864
+    second: Soldado_201
+  - first:
+      213: 6464001210470900700
+    second: Soldado_202
+  - first:
+      213: -6260215272880142735
+    second: Soldado_203
+  - first:
+      213: 9053944164720695406
+    second: Soldado_204
+  - first:
+      213: -201594083565402856
+    second: Soldado_205
+  - first:
+      213: 3064561926176658575
+    second: Soldado_206
+  - first:
+      213: 5003204740469015879
+    second: Soldado_207
+  - first:
+      213: 7128628094840049276
+    second: Soldado_208
+  - first:
+      213: 490487293428371041
+    second: Soldado_209
+  - first:
+      213: 4943225489725922281
+    second: Soldado_210
+  - first:
+      213: -4941792832821915157
+    second: Soldado_211
+  - first:
+      213: -1264568298906655602
+    second: Soldado_212
+  - first:
+      213: 7452123263329498001
+    second: Soldado_213
+  - first:
+      213: -8714376631236283473
+    second: Soldado_214
+  - first:
+      213: -6446231083310442482
+    second: Soldado_215
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 41
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Soldado_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f475108d690278b50800000000000000
+      internalID: 6595276011548530511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bcb31eae2493000800000000000000
+      internalID: 16117650241080079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6a05e6338713ed0800000000000000
+      internalID: -2436033761141283151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_3
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f34dbc4ac480a90800000000000000
+      internalID: -7347538521376932079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_4
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94519a865d87ecea0800000000000000
+      internalID: -5850606007928416951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5532d72054db2780800000000000000
+      internalID: -8706632013860162213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_6
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027e0165bd18bb610800000000000000
+      internalID: 1638045668521076512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_7
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b998b8835c2aeb5c0800000000000000
+      internalID: -4197738834721797733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b27db63b93c4ff0800000000000000
+      internalID: -50602053036725370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180bf6eee30f9ee90800000000000000
+      internalID: -6995796393064419199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a428a45f01beef40800000000000000
+      internalID: 5759735652856374439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661068dee0226a870800000000000000
+      internalID: 8693673578195190118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e73d92a958731660800000000000000
+      internalID: 7355354942801786850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_13
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ad44058907074a0800000000000000
+      internalID: -6597649654613747173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_14
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa5e60d4194db5a0800000000000000
+      internalID: -6503961933108061528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_15
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cd7fdcb8331b770800000000000000
+      internalID: 8624731436940254363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_16
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279d373dddf01e3b0800000000000000
+      internalID: -5485085425750779534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_17
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a554a7416e5fdefd0800000000000000
+      internalID: -2310920665236355750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_18
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0097bb8dec25fad0800000000000000
+      internalID: -2669177805384216564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_19
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad12f3b4c9e5a5b50800000000000000
+      internalID: 6582677830725738970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_20
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67be3ac5de0bd00d0800000000000000
+      internalID: -3454910805615318154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_21
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff8b8dd328a43ff0800000000000000
+      internalID: -57236023254741005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_22
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1efed0d1ff257bc0800000000000000
+      internalID: -3786067196097135075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_23
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b718aa0c831b5150800000000000000
+      internalID: 5862300832147969975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_24
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 288
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4b62edba2035ec0800000000000000
+      internalID: -3579514341639670620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ee6694626e42100800000000000000
+      internalID: 82443745314139729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8852f5586f8bee150800000000000000
+      internalID: 5903859530468369800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_27
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61556d61cfe68e90800000000000000
+      internalID: -7023662954794626707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_28
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d381f1bee8e8a31c0800000000000000
+      internalID: -4523146131259058115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_29
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ccb5511213c4c80800000000000000
+      internalID: -8337234792007611288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_30
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a074d704104e590800000000000000
+      internalID: -7645984890876917175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_31
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a925f73fa1dedc0b0800000000000000
+      internalID: -5706644452798410086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_32
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b764ac615b3d8f1a0800000000000000
+      internalID: -6775432864654014853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_33
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106759dacf7ff030800000000000000
+      internalID: 3530681142088261656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_34
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc207fbf4ce2b890800000000000000
+      internalID: -7443627406831637315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_35
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3a00a9fd2eb4e10800000000000000
+      internalID: 2183087894380454896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_36
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d195c24820a8dc90800000000000000
+      internalID: -7144784714043911720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_37
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b335179ad8ca7b700800000000000000
+      internalID: 556102803436688187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_38
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fb2f2c1898521d0800000000000000
+      internalID: -3376141155229843619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_39
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca59f6ed7bf7d4210800000000000000
+      internalID: 1318850693577020844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_40
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca80a3a72e827be0800000000000000
+      internalID: -1480965026551395636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_41
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9523bfd37a31040800000000000000
+      internalID: 4617217927634115017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_42
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41efe2a51f27c5fb0800000000000000
+      internalID: -4657721533682221548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_43
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd84ec024fabba740800000000000000
+      internalID: 5164426955395582171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_44
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08c3b067b1ab7b30800000000000000
+      internalID: 4286197279346640909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_45
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ca5b23ff22eda30800000000000000
+      internalID: 4241866378492357772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_46
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cb1725967925fe0800000000000000
+      internalID: -1201731671943955318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_47
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52143ed0376d74a0800000000000000
+      internalID: -6594000819816492449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_48
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 247
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396b7a72135ffb620800000000000000
+      internalID: 2792219885460502163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83bb7fd7e2fd6b10800000000000000
+      internalID: 1976502889186309004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_50
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409b18394eb11d8e0800000000000000
+      internalID: -1670523318236497660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_51
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449253e85ff93f510800000000000000
+      internalID: 1581783771138828612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_52
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceb45fad9a2cff90800000000000000
+      internalID: -6918608070808125754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_53
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01bd1ea416afbc10800000000000000
+      internalID: 2071556961364455691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_54
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d170cc21626ea7c0800000000000000
+      internalID: -4058198044712078892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_55
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f39febee836d7b30800000000000000
+      internalID: 4286691885821432821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_56
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8236eca7d3631e010800000000000000
+      internalID: 1216313012047995688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_57
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab9db2a01710c50800000000000000
+      internalID: 6629704414965381798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_58
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110f12fe6428faac0800000000000000
+      internalID: -3841708715952443375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_59
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367b41d10050fee20800000000000000
+      internalID: 3381927343224567651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_60
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647f1324b772860b0800000000000000
+      internalID: -5735290715111295162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_61
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85e10d3b6cb99360800000000000000
+      internalID: 7176974649962653069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_62
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5850e6a698d7cfd30800000000000000
+      internalID: 4466582959594276229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_63
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30c00238d6181ba0800000000000000
+      internalID: -6118114975975161797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_64
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75a2839fab009d10800000000000000
+      internalID: 2130215472468239738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_65
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2a3ac92e7d1f430800000000000000
+      internalID: 3815067727650071208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_66
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfc7cdfc556cd520800000000000000
+      internalID: 2728166924348805040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_67
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4232e80d3e541310800000000000000
+      internalID: 1374827402489901642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_68
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc56dedde9976c70800000000000000
+      internalID: 8964302830229150963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_69
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dce45945d59e580800000000000000
+      internalID: -8797397779227947755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_70
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd419f5479cf1520800000000000000
+      internalID: 2675078205338111478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_71
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 206
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb92396258db2ca70800000000000000
+      internalID: 8845840997684554171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c6776d5150cd670800000000000000
+      internalID: 8564726182702443581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8d885d3d7ef65b0800000000000000
+      internalID: -5372820933423081244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_74
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3415a4a0a8e8840800000000000000
+      internalID: 5228267994224870350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_75
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403025c376f3a1a70800000000000000
+      internalID: 8798414534647874308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_76
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3eee27629cb919d0800000000000000
+      internalID: -2803001956079047105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_77
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1503cdc7b0d3b08d0800000000000000
+      internalID: -2879140417224560559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_78
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90cc901c3876a8c0800000000000000
+      internalID: -3988368220617916257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_79
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c019f8584fac5f0800000000000000
+      internalID: -735506734645179342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_80
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a36fbc58f8202060800000000000000
+      internalID: 6926581274068870049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_81
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6651898e67df7980800000000000000
+      internalID: -8538869498717841812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_82
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee28aef2506a57170800000000000000
+      internalID: 8175623239769948910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_83
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3d511a2ea5a9a40800000000000000
+      internalID: 5375709034631779269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_84
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73bd01b584905bc0800000000000000
+      internalID: -3796371183951301766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_85
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299f7af6de27d1cb0800000000000000
+      internalID: -4891627256148395630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_86
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5760befc0ae028c10800000000000000
+      internalID: 2054220463880210037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_87
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc491bbe73c3f5dc0800000000000000
+      internalID: -3648130962271660853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_88
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0183cf0ab90f42300800000000000000
+      internalID: 226570432486848528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_89
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c13b4c061b997c70800000000000000
+      internalID: 8969370651882893767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_90
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc5e6dda9a4e7990800000000000000
+      internalID: -7386384309840618309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_91
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c455fde5a82e36980800000000000000
+      internalID: -8546738583894010548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_92
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1fe7a4656c578c0800000000000000
+      internalID: -4002074619929497139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_93
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a1b41919aa28ef0800000000000000
+      internalID: -107335898918872519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_94
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 165
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933253ad31b1027a0800000000000000
+      internalID: -6404088898041601223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393d1bf01d1d82d30800000000000000
+      internalID: 4407002931223712659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_96
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e45cb87b4eab7330800000000000000
+      internalID: 3709750357241124067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_97
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e61fa68a1f4d290800000000000000
+      internalID: -7866396943458406803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_98
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03e10eca4ed5bca0800000000000000
+      internalID: -6001646515536141555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_99
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ab5173c16938a90800000000000000
+      internalID: -7312836321992131948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_100
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55660a763c21a9a30800000000000000
+      internalID: 4222708231079749205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_101
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fd4fd4d3fc201d0800000000000000
+      internalID: -3385916107621343458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_102
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1ebd528d521b8b0800000000000000
+      internalID: -5138284089574694423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_103
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e7b164fff71f480800000000000000
+      internalID: -8867165456946201058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_104
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335fcf0dd92c69230800000000000000
+      internalID: 3645314931474887987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_105
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628227efb00fa0cc0800000000000000
+      internalID: -3743916205900945370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_106
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12609d0cc2acab60800000000000000
+      internalID: 7758755255337116186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_107
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af36debfe96b2dfc0800000000000000
+      internalID: -3471511568801504262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_108
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc59cdbb9018b7820800000000000000
+      internalID: 2917067062459012559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_109
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96911086430863260800000000000000
+      internalID: 7076984827030870377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_110
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d2a9001f2b66f0800000000000000
+      internalID: -690406371943590218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_111
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce49b74532d85ad20800000000000000
+      internalID: 3289190285744772332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_112
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ef507931fc5f600800000000000000
+      internalID: 501534616566759026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_113
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67daf115f7da73690800000000000000
+      internalID: -7622433081967792778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_114
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f394e2c8732917950800000000000000
+      internalID: 6445093309016590655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_115
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227bb76e62c40f990800000000000000
+      internalID: -7354294461536684254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_116
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b70f8c12df23e10800000000000000
+      internalID: 2176079891520322418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_117
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 124
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9d8b94eb71457e0800000000000000
+      internalID: -1777769846856427089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_118
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdfc8a52200201d0800000000000000
+      internalID: -3386143822281114166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_119
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe9915c3bcf4d4d0800000000000000
+      internalID: -3110583593570033923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_120
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4695a6bde796e6ea0800000000000000
+      internalID: -5877644470103942812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_121
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b43cbfa5edee870800000000000000
+      internalID: 8714146811360791389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_122
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b2a9d86b7e5c0c0800000000000000
+      internalID: -4555980676769633484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_123
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23307eea2ebaf7930800000000000000
+      internalID: 4143219172289479474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_124
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78d2bd0d49ab7770800000000000000
+      internalID: 8609661261056235645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_125
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bce7cd14e4caeb0800000000000000
+      internalID: -4707301465729873016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_126
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd4d85d229fff250800000000000000
+      internalID: 5980772758178319859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_127
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039ad59b2cf054d50800000000000000
+      internalID: 6720795347928328496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_128
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fc3d26162b304f0800000000000000
+      internalID: -863650572185383047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_129
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345bab9b0331d4200800000000000000
+      internalID: 165809861277955395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_130
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30c68af0298d9c20800000000000000
+      internalID: 3214876483747495996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_131
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4211c17e5ba334280800000000000000
+      internalID: -9060333472398438108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_132
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790d830d9b7ebb0d0800000000000000
+      internalID: -3405873907927297897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_133
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abde354ce437b22f0800000000000000
+      internalID: -996576110393954886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_134
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd5f2d89a0e240c0800000000000000
+      internalID: -4592861651141698096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_135
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d9df187f06decf0800000000000000
+      internalID: -221414190517215848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_136
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bda2076a3a0ec10800000000000000
+      internalID: 2080842963086924622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_137
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a233a545c2b6c4c0800000000000000
+      internalID: -4267527036540341596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_138
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbc75f78020937b0800000000000000
+      internalID: -5244158055576777776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_139
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb17459a92925210800000000000000
+      internalID: 1320278833400060851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_140
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 83
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b5d875655ab6b60800000000000000
+      internalID: 7740462174820981608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_141
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a626eed1da4975a0800000000000000
+      internalID: -6523100320021207391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_142
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8ef6ba6817a4f50800000000000000
+      internalID: 6866425405095536865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_143
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d78afbb7de86df0800000000000000
+      internalID: -186638268783624934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_144
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0beba85ebc94c0150800000000000000
+      internalID: 5840123956870954672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_145
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d97587d1e16afbd0800000000000000
+      internalID: -2595654612614284848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_146
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0c113c46362b3d0800000000000000
+      internalID: -3192379901431660337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_147
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ff865521df0d160800000000000000
+      internalID: 7048411672019009394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_148
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea87afa40b3679c0800000000000000
+      internalID: -3929888733521278236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_149
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ad90369af5cb510800000000000000
+      internalID: 1566231951533791895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_150
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e181e5ab3ba5fdf00800000000000000
+      internalID: 1143732558347769886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_151
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39625276369689d0800000000000000
+      internalID: -2772363360009557701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_152
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a014bdc792c4cf9f0800000000000000
+      internalID: -433387723062296310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_153
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a614bbc717c56feb0800000000000000
+      internalID: -4686456719738715798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_154
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1794f8e83f9fab0800000000000000
+      internalID: -4973676519839141450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_155
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aef0d818dc4c8d20800000000000000
+      internalID: 3282082719459245733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_156
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4351e1cacc7cf4b0800000000000000
+      internalID: -5405308242473430196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_157
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb423bfdf1a909f60800000000000000
+      internalID: 8039094796544058556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_158
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a36b952cbeb7b8a0800000000000000
+      internalID: -6289348639305538651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_159
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b427da05d836164c0800000000000000
+      internalID: -4296043110939659701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_160
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64451c176bdf2010800000000000000
+      internalID: 1166392064411518063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_161
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f3d87e6436657d0800000000000000
+      internalID: -2930045351374274740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_162
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92315c553c1733f10800000000000000
+      internalID: 2248265722759549737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_163
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 42
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbbd06636570cb00800000000000000
+      internalID: 846805799720041422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_164
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02166f91902016fe0800000000000000
+      internalID: -1197673787790302944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_165
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f876423cd0d5bc20800000000000000
+      internalID: 3221710752608319729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_166
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f76ea480d711560800000000000000
+      internalID: 7282739547004632916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_167
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16084f8b5c1c9b30800000000000000
+      internalID: 4295339324176074270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_168
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1a1d078a4f01a30800000000000000
+      internalID: 4184113058111660451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_169
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138b0f198821cc210800000000000000
+      internalID: 1354477965705001009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_170
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6437a27aa3c48be70800000000000000
+      internalID: 9131132059290071878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_171
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54c6a9398c279850800000000000000
+      internalID: 6383619964710339674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_172
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4c0a3fcbc66a5a0800000000000000
+      internalID: -6510396652520422174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_173
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78e611ed2beed4c0800000000000000
+      internalID: -4260709615163479938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_174
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1701ebcaa058a66b0800000000000000
+      internalID: -5302279330381033359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_175
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5002051c4281a3df0800000000000000
+      internalID: -199820687323422715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_176
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301088fa84a63c610800000000000000
+      internalID: 1640271549708108035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_177
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71797735341b9b570800000000000000
+      internalID: 8483006275850311447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_178
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a2fb77d898ac490800000000000000
+      internalID: -7725210970108253594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_179
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8199a4adde05b70800000000000000
+      internalID: 8885863586612189417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_180
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1761077e008892c40800000000000000
+      internalID: 5488067158391920241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_181
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0cdc8403c45f020800000000000000
+      internalID: 2374888148771389643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_182
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d750b179c5201590800000000000000
+      internalID: -7705617415304882223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_183
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4db901d7cf8731e0800000000000000
+      internalID: -2218146203088339635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_184
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39989f11bf0f95310800000000000000
+      internalID: 1394410520776903059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_185
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3715192d5aec3cb50800000000000000
+      internalID: 6612355889507684723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soldado_186
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dc725c9dac10df0800000000000000
+      internalID: -215668270472639202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e1b33c86ebfb79a4496b624184e75732
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Soldado_0: 6595276011548530511
+      Soldado_1: 16117650241080079
+      Soldado_10: 5759735652856374439
+      Soldado_100: 4222708231079749205
+      Soldado_101: -3385916107621343458
+      Soldado_102: -5138284089574694423
+      Soldado_103: -8867165456946201058
+      Soldado_104: 3645314931474887987
+      Soldado_105: -3743916205900945370
+      Soldado_106: 7758755255337116186
+      Soldado_107: -3471511568801504262
+      Soldado_108: 2917067062459012559
+      Soldado_109: 7076984827030870377
+      Soldado_11: 8693673578195190118
+      Soldado_110: -690406371943590218
+      Soldado_111: 3289190285744772332
+      Soldado_112: 501534616566759026
+      Soldado_113: -7622433081967792778
+      Soldado_114: 6445093309016590655
+      Soldado_115: -7354294461536684254
+      Soldado_116: 2176079891520322418
+      Soldado_117: -1777769846856427089
+      Soldado_118: -3386143822281114166
+      Soldado_119: -3110583593570033923
+      Soldado_12: 7355354942801786850
+      Soldado_120: -5877644470103942812
+      Soldado_121: 8714146811360791389
+      Soldado_122: -4555980676769633484
+      Soldado_123: 4143219172289479474
+      Soldado_124: 8609661261056235645
+      Soldado_125: -4707301465729873016
+      Soldado_126: 5980772758178319859
+      Soldado_127: 6720795347928328496
+      Soldado_128: -863650572185383047
+      Soldado_129: 165809861277955395
+      Soldado_13: -6597649654613747173
+      Soldado_130: 3214876483747495996
+      Soldado_131: -9060333472398438108
+      Soldado_132: -3405873907927297897
+      Soldado_133: -996576110393954886
+      Soldado_134: -4592861651141698096
+      Soldado_135: -221414190517215848
+      Soldado_136: 2080842963086924622
+      Soldado_137: -4267527036540341596
+      Soldado_138: -5244158055576777776
+      Soldado_139: 1320278833400060851
+      Soldado_14: -6503961933108061528
+      Soldado_140: 7740462174820981608
+      Soldado_141: -6523100320021207391
+      Soldado_142: 6866425405095536865
+      Soldado_143: -186638268783624934
+      Soldado_144: 5840123956870954672
+      Soldado_145: -2595654612614284848
+      Soldado_146: -3192379901431660337
+      Soldado_147: 7048411672019009394
+      Soldado_148: -3929888733521278236
+      Soldado_149: 1566231951533791895
+      Soldado_15: 8624731436940254363
+      Soldado_150: 1143732558347769886
+      Soldado_151: -2772363360009557701
+      Soldado_152: -433387723062296310
+      Soldado_153: -4686456719738715798
+      Soldado_154: -4973676519839141450
+      Soldado_155: 3282082719459245733
+      Soldado_156: -5405308242473430196
+      Soldado_157: 8039094796544058556
+      Soldado_158: -6289348639305538651
+      Soldado_159: -4296043110939659701
+      Soldado_16: -5485085425750779534
+      Soldado_160: 1166392064411518063
+      Soldado_161: -2930045351374274740
+      Soldado_162: 2248265722759549737
+      Soldado_163: 846805799720041422
+      Soldado_164: -1197673787790302944
+      Soldado_165: 3221710752608319729
+      Soldado_166: 7282739547004632916
+      Soldado_167: 4295339324176074270
+      Soldado_168: 4184113058111660451
+      Soldado_169: 1354477965705001009
+      Soldado_17: -2310920665236355750
+      Soldado_170: 9131132059290071878
+      Soldado_171: 6383619964710339674
+      Soldado_172: -6510396652520422174
+      Soldado_173: -4260709615163479938
+      Soldado_174: -5302279330381033359
+      Soldado_175: -199820687323422715
+      Soldado_176: 1640271549708108035
+      Soldado_177: 8483006275850311447
+      Soldado_178: -7725210970108253594
+      Soldado_179: 8885863586612189417
+      Soldado_18: -2669177805384216564
+      Soldado_180: 5488067158391920241
+      Soldado_181: 2374888148771389643
+      Soldado_182: -7705617415304882223
+      Soldado_183: -2218146203088339635
+      Soldado_184: 1394410520776903059
+      Soldado_185: 6612355889507684723
+      Soldado_186: -215668270472639202
+      Soldado_19: 6582677830725738970
+      Soldado_2: -2436033761141283151
+      Soldado_20: -3454910805615318154
+      Soldado_21: -57236023254741005
+      Soldado_22: -3786067196097135075
+      Soldado_23: 5862300832147969975
+      Soldado_24: -3579514341639670620
+      Soldado_25: 82443745314139729
+      Soldado_26: 5903859530468369800
+      Soldado_27: -7023662954794626707
+      Soldado_28: -4523146131259058115
+      Soldado_29: -8337234792007611288
+      Soldado_3: -7347538521376932079
+      Soldado_30: -7645984890876917175
+      Soldado_31: -5706644452798410086
+      Soldado_32: -6775432864654014853
+      Soldado_33: 3530681142088261656
+      Soldado_34: -7443627406831637315
+      Soldado_35: 2183087894380454896
+      Soldado_36: -7144784714043911720
+      Soldado_37: 556102803436688187
+      Soldado_38: -3376141155229843619
+      Soldado_39: 1318850693577020844
+      Soldado_4: -5850606007928416951
+      Soldado_40: -1480965026551395636
+      Soldado_41: 4617217927634115017
+      Soldado_42: -4657721533682221548
+      Soldado_43: 5164426955395582171
+      Soldado_44: 4286197279346640909
+      Soldado_45: 4241866378492357772
+      Soldado_46: -1201731671943955318
+      Soldado_47: -6594000819816492449
+      Soldado_48: 2792219885460502163
+      Soldado_49: 1976502889186309004
+      Soldado_5: -8706632013860162213
+      Soldado_50: -1670523318236497660
+      Soldado_51: 1581783771138828612
+      Soldado_52: -6918608070808125754
+      Soldado_53: 2071556961364455691
+      Soldado_54: -4058198044712078892
+      Soldado_55: 4286691885821432821
+      Soldado_56: 1216313012047995688
+      Soldado_57: 6629704414965381798
+      Soldado_58: -3841708715952443375
+      Soldado_59: 3381927343224567651
+      Soldado_6: 1638045668521076512
+      Soldado_60: -5735290715111295162
+      Soldado_61: 7176974649962653069
+      Soldado_62: 4466582959594276229
+      Soldado_63: -6118114975975161797
+      Soldado_64: 2130215472468239738
+      Soldado_65: 3815067727650071208
+      Soldado_66: 2728166924348805040
+      Soldado_67: 1374827402489901642
+      Soldado_68: 8964302830229150963
+      Soldado_69: -8797397779227947755
+      Soldado_7: -4197738834721797733
+      Soldado_70: 2675078205338111478
+      Soldado_71: 8845840997684554171
+      Soldado_72: 8564726182702443581
+      Soldado_73: -5372820933423081244
+      Soldado_74: 5228267994224870350
+      Soldado_75: 8798414534647874308
+      Soldado_76: -2803001956079047105
+      Soldado_77: -2879140417224560559
+      Soldado_78: -3988368220617916257
+      Soldado_79: -735506734645179342
+      Soldado_8: -50602053036725370
+      Soldado_80: 6926581274068870049
+      Soldado_81: -8538869498717841812
+      Soldado_82: 8175623239769948910
+      Soldado_83: 5375709034631779269
+      Soldado_84: -3796371183951301766
+      Soldado_85: -4891627256148395630
+      Soldado_86: 2054220463880210037
+      Soldado_87: -3648130962271660853
+      Soldado_88: 226570432486848528
+      Soldado_89: 8969370651882893767
+      Soldado_9: -6995796393064419199
+      Soldado_90: -7386384309840618309
+      Soldado_91: -8546738583894010548
+      Soldado_92: -4002074619929497139
+      Soldado_93: -107335898918872519
+      Soldado_94: -6404088898041601223
+      Soldado_95: 4407002931223712659
+      Soldado_96: 3709750357241124067
+      Soldado_97: -7866396943458406803
+      Soldado_98: -6001646515536141555
+      Soldado_99: -7312836321992131948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

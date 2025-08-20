@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: 17b34dd8414596f4caffc6efc955bd13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4795987162406289495
+    second: SoldadoTorreta_0
+  - first:
+      213: -8597806194272686818
+    second: SoldadoTorreta_1
+  - first:
+      213: -7526836274824844244
+    second: SoldadoTorreta_2
+  - first:
+      213: -6197176067507258029
+    second: SoldadoTorreta_3
+  - first:
+      213: 4809034905022673132
+    second: SoldadoTorreta_4
+  - first:
+      213: -7629532131101526024
+    second: SoldadoTorreta_5
+  - first:
+      213: 1808790302516207996
+    second: SoldadoTorreta_6
+  - first:
+      213: 5667831572867898923
+    second: SoldadoTorreta_7
+  - first:
+      213: -4426744660788850428
+    second: SoldadoTorreta_8
+  - first:
+      213: -3839216329311974745
+    second: SoldadoTorreta_9
+  - first:
+      213: 1059630566787838981
+    second: SoldadoTorreta_10
+  - first:
+      213: 2747183995517247293
+    second: SoldadoTorreta_11
+  - first:
+      213: -4644699085225364694
+    second: SoldadoTorreta_12
+  - first:
+      213: 8750305434324602982
+    second: SoldadoTorreta_13
+  - first:
+      213: -5036274201770666619
+    second: SoldadoTorreta_14
+  - first:
+      213: 7512252764255037327
+    second: SoldadoTorreta_15
+  - first:
+      213: 1799640454538581911
+    second: SoldadoTorreta_16
+  - first:
+      213: 4111135544652071537
+    second: SoldadoTorreta_17
+  - first:
+      213: -983231793032850049
+    second: SoldadoTorreta_18
+  - first:
+      213: 7692979399675655212
+    second: SoldadoTorreta_19
+  - first:
+      213: 8549390631949837551
+    second: SoldadoTorreta_20
+  - first:
+      213: 6802748888005095308
+    second: SoldadoTorreta_21
+  - first:
+      213: -2590328339610345919
+    second: SoldadoTorreta_22
+  - first:
+      213: -6070098406353082825
+    second: SoldadoTorreta_23
+  - first:
+      213: 8995903405379458948
+    second: SoldadoTorreta_24
+  - first:
+      213: -8790099231008643273
+    second: SoldadoTorreta_25
+  - first:
+      213: -7548799175796442012
+    second: SoldadoTorreta_26
+  - first:
+      213: 5757193159488590632
+    second: SoldadoTorreta_27
+  - first:
+      213: -5868550830509939555
+    second: SoldadoTorreta_28
+  - first:
+      213: 3516210783463197677
+    second: SoldadoTorreta_29
+  - first:
+      213: 4358921962517397128
+    second: SoldadoTorreta_30
+  - first:
+      213: -5422766407730275998
+    second: SoldadoTorreta_31
+  - first:
+      213: -5566904367420939372
+    second: SoldadoTorreta_32
+  - first:
+      213: 7961524919850727597
+    second: SoldadoTorreta_33
+  - first:
+      213: 1051744533630415982
+    second: SoldadoTorreta_34
+  - first:
+      213: 6535954379293681348
+    second: SoldadoTorreta_35
+  - first:
+      213: 4629636663396351917
+    second: SoldadoTorreta_36
+  - first:
+      213: -2141162306745874581
+    second: SoldadoTorreta_37
+  - first:
+      213: 2707713538889175542
+    second: SoldadoTorreta_38
+  - first:
+      213: -5306362380713430413
+    second: SoldadoTorreta_39
+  - first:
+      213: -437886848591869701
+    second: SoldadoTorreta_40
+  - first:
+      213: 3382845112672091391
+    second: SoldadoTorreta_41
+  - first:
+      213: 876505809059566855
+    second: SoldadoTorreta_42
+  - first:
+      213: -3450974504847638132
+    second: SoldadoTorreta_43
+  - first:
+      213: 6075086189365745828
+    second: SoldadoTorreta_44
+  - first:
+      213: -3413075298295262869
+    second: SoldadoTorreta_45
+  - first:
+      213: 5293134165190283082
+    second: SoldadoTorreta_46
+  - first:
+      213: 2293814186733423520
+    second: SoldadoTorreta_47
+  - first:
+      213: -7298207303403814863
+    second: SoldadoTorreta_48
+  - first:
+      213: 6370111362540858258
+    second: SoldadoTorreta_49
+  - first:
+      213: -9210882563306133451
+    second: SoldadoTorreta_50
+  - first:
+      213: 6141240242666833204
+    second: SoldadoTorreta_51
+  - first:
+      213: 94188639972098557
+    second: SoldadoTorreta_52
+  - first:
+      213: -1579287219501093299
+    second: SoldadoTorreta_53
+  - first:
+      213: 3349972555938397278
+    second: SoldadoTorreta_54
+  - first:
+      213: -5618031212136344243
+    second: SoldadoTorreta_55
+  - first:
+      213: 210597829415842476
+    second: SoldadoTorreta_56
+  - first:
+      213: 1914086712251763660
+    second: SoldadoTorreta_57
+  - first:
+      213: -4230146534132998156
+    second: SoldadoTorreta_58
+  - first:
+      213: -8605139420436616245
+    second: SoldadoTorreta_59
+  - first:
+      213: 7791094418445253084
+    second: SoldadoTorreta_60
+  - first:
+      213: 897124779261237418
+    second: SoldadoTorreta_61
+  - first:
+      213: -5507273612875784676
+    second: SoldadoTorreta_62
+  - first:
+      213: 1692343866482007450
+    second: SoldadoTorreta_63
+  - first:
+      213: -287847257135657578
+    second: SoldadoTorreta_64
+  - first:
+      213: 3912223782816527466
+    second: SoldadoTorreta_65
+  - first:
+      213: 8469674678079875884
+    second: SoldadoTorreta_66
+  - first:
+      213: 3985451471359280610
+    second: SoldadoTorreta_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 41
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SoldadoTorreta_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7508f8af9e4ce8240800000000000000
+      internalID: 4795987162406289495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d29b6c1d47ea880800000000000000
+      internalID: -8597806194272686818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c6a84794e4b8790800000000000000
+      internalID: -7526836274824844244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_3
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d7dad53353ff9a0800000000000000
+      internalID: -6197176067507258029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_4
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0b45a44cf1db240800000000000000
+      internalID: 4809034905022673132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7b34323f47e1690800000000000000
+      internalID: -7629532131101526024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_6
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7166ae523d1a1910800000000000000
+      internalID: 1808790302516207996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_7
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ed88b39ce28ae40800000000000000
+      internalID: 5667831572867898923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401d2565f2b0192c0800000000000000
+      internalID: -4426744660788850428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa0b7be61d58bac0800000000000000
+      internalID: -3839216329311974745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504f886e26094be00800000000000000
+      internalID: 1059630566787838981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f9179e945ff1620800000000000000
+      internalID: 2747183995517247293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a237f886ac6ba8fb0800000000000000
+      internalID: -4644699085225364694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_13
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66096117e645f6970800000000000000
+      internalID: 8750305434324602982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_14
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585defbfb4f8b1ab0800000000000000
+      internalID: -5036274201770666619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_15
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f872e546612e04860800000000000000
+      internalID: 7512252764255037327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_16
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797d130657b99f810800000000000000
+      internalID: 1799640454538581911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17208720fffad0930800000000000000
+      internalID: 4111135544652071537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_18
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f751864c4ebda52f0800000000000000
+      internalID: -983231793032850049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b01e3104f2ca60800000000000000
+      internalID: 7692979399675655212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe42c6fab7985a670800000000000000
+      internalID: 8549390631949837551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f2ab53218386e50800000000000000
+      internalID: 6802748888005095308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_22
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ed5e9691e4d0cd0800000000000000
+      internalID: -2590328339610345919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_23
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736e8a109ada2cba0800000000000000
+      internalID: -6070098406353082825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_24
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4879e5f1c7ed7dc70800000000000000
+      internalID: 8995903405379458948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_25
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737ab43425b430680800000000000000
+      internalID: -8790099231008643273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_26
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c34e515274d3790800000000000000
+      internalID: -7548799175796442012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_27
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82350a6fca8a5ef40800000000000000
+      internalID: 5757193159488590632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_28
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a121dc18be8ea0800000000000000
+      internalID: -5868550830509939555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_29
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debc8bfe3171cc030800000000000000
+      internalID: 3516210783463197677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_30
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e7f7b2e600e7c30800000000000000
+      internalID: 4358921962517397128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_31
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269d057eea67eb4b0800000000000000
+      internalID: -5422766407730275998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_32
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493ed49f8f16eb2b0800000000000000
+      internalID: -5566904367420939372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_33
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da87f1e8bb40d7e60800000000000000
+      internalID: 7961524919850727597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64ff79b41c889e00800000000000000
+      internalID: 1051744533630415982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c665f501ef54ba50800000000000000
+      internalID: 6535954379293681348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_36
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf3dd83406cf3040800000000000000
+      internalID: 4629636663396351917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_37
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67c4f3f9301942e0800000000000000
+      internalID: -2141162306745874581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_38
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f151071e1bb39520800000000000000
+      internalID: 2707713538889175542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_39
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372741077830c56b0800000000000000
+      internalID: -5306362380713430413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_40
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8cdd13b305ce9f0800000000000000
+      internalID: -437886848591869701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_41
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc7cf6f4b742fe20800000000000000
+      internalID: 3382845112672091391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_42
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705df80b369f92c00800000000000000
+      internalID: 876505809059566855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_43
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8180adc8fcab10d0800000000000000
+      internalID: -3450974504847638132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_44
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8d609b3ba0f4450800000000000000
+      internalID: 6075086189365745828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_45
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b615375791252a0d0800000000000000
+      internalID: -3413075298295262869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_46
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f86a0aa7df47940800000000000000
+      internalID: 5293134165190283082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_47
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab4ff489d345df10800000000000000
+      internalID: 2293814186733423520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_48
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1304477002f87ba90800000000000000
+      internalID: -7298207303403814863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_49
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b6defa88e276850800000000000000
+      internalID: 6370111362540858258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_50
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5386c4a2c1f5c2080800000000000000
+      internalID: -9210882563306133451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4358d7886711a3550800000000000000
+      internalID: 6141240242666833204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_52
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df10a6ba110ae4100800000000000000
+      internalID: 94188639972098557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_53
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ea25b24ae351ae0800000000000000
+      internalID: -1579287219501093299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_54
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cf30c6a4e7d7e20800000000000000
+      internalID: 3349972555938397278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d455e8fc06eb802b0800000000000000
+      internalID: -5618031212136344243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_56
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2bccc2c913ce200800000000000000
+      internalID: 210597829415842476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_57
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbcf0939b3309a10800000000000000
+      internalID: 1914086712251763660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_58
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff1725b3208b45c0800000000000000
+      internalID: -4230146534132998156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_59
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb2a220a47649880800000000000000
+      internalID: -8605139420436616245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_60
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd935f638178f1c60800000000000000
+      internalID: 7791094418445253084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_61
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8111bcb3a337c00800000000000000
+      internalID: 897124779261237418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_62
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e18afe3db3293b0800000000000000
+      internalID: -5507273612875784676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_63
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d9877b7c96c7710800000000000000
+      internalID: 1692343866482007450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_64
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dcbd8d17c510cf0800000000000000
+      internalID: -287847257135657578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_65
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a643d987dc20b4630800000000000000
+      internalID: 3912223782816527466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_66
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b6216de345a8570800000000000000
+      internalID: 8469674678079875884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoldadoTorreta_67
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e58de35ffa2f4730800000000000000
+      internalID: 3985451471359280610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 66093577560679a4392ff1ed4e699e66
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SoldadoTorreta_0: 4795987162406289495
+      SoldadoTorreta_1: -8597806194272686818
+      SoldadoTorreta_10: 1059630566787838981
+      SoldadoTorreta_11: 2747183995517247293
+      SoldadoTorreta_12: -4644699085225364694
+      SoldadoTorreta_13: 8750305434324602982
+      SoldadoTorreta_14: -5036274201770666619
+      SoldadoTorreta_15: 7512252764255037327
+      SoldadoTorreta_16: 1799640454538581911
+      SoldadoTorreta_17: 4111135544652071537
+      SoldadoTorreta_18: -983231793032850049
+      SoldadoTorreta_19: 7692979399675655212
+      SoldadoTorreta_2: -7526836274824844244
+      SoldadoTorreta_20: 8549390631949837551
+      SoldadoTorreta_21: 6802748888005095308
+      SoldadoTorreta_22: -2590328339610345919
+      SoldadoTorreta_23: -6070098406353082825
+      SoldadoTorreta_24: 8995903405379458948
+      SoldadoTorreta_25: -8790099231008643273
+      SoldadoTorreta_26: -7548799175796442012
+      SoldadoTorreta_27: 5757193159488590632
+      SoldadoTorreta_28: -5868550830509939555
+      SoldadoTorreta_29: 3516210783463197677
+      SoldadoTorreta_3: -6197176067507258029
+      SoldadoTorreta_30: 4358921962517397128
+      SoldadoTorreta_31: -5422766407730275998
+      SoldadoTorreta_32: -5566904367420939372
+      SoldadoTorreta_33: 7961524919850727597
+      SoldadoTorreta_34: 1051744533630415982
+      SoldadoTorreta_35: 6535954379293681348
+      SoldadoTorreta_36: 4629636663396351917
+      SoldadoTorreta_37: -2141162306745874581
+      SoldadoTorreta_38: 2707713538889175542
+      SoldadoTorreta_39: -5306362380713430413
+      SoldadoTorreta_4: 4809034905022673132
+      SoldadoTorreta_40: -437886848591869701
+      SoldadoTorreta_41: 3382845112672091391
+      SoldadoTorreta_42: 876505809059566855
+      SoldadoTorreta_43: -3450974504847638132
+      SoldadoTorreta_44: 6075086189365745828
+      SoldadoTorreta_45: -3413075298295262869
+      SoldadoTorreta_46: 5293134165190283082
+      SoldadoTorreta_47: 2293814186733423520
+      SoldadoTorreta_48: -7298207303403814863
+      SoldadoTorreta_49: 6370111362540858258
+      SoldadoTorreta_5: -7629532131101526024
+      SoldadoTorreta_50: -9210882563306133451
+      SoldadoTorreta_51: 6141240242666833204
+      SoldadoTorreta_52: 94188639972098557
+      SoldadoTorreta_53: -1579287219501093299
+      SoldadoTorreta_54: 3349972555938397278
+      SoldadoTorreta_55: -5618031212136344243
+      SoldadoTorreta_56: 210597829415842476
+      SoldadoTorreta_57: 1914086712251763660
+      SoldadoTorreta_58: -4230146534132998156
+      SoldadoTorreta_59: -8605139420436616245
+      SoldadoTorreta_6: 1808790302516207996
+      SoldadoTorreta_60: 7791094418445253084
+      SoldadoTorreta_61: 897124779261237418
+      SoldadoTorreta_62: -5507273612875784676
+      SoldadoTorreta_63: 1692343866482007450
+      SoldadoTorreta_64: -287847257135657578
+      SoldadoTorreta_65: 3912223782816527466
+      SoldadoTorreta_66: 8469674678079875884
+      SoldadoTorreta_67: 3985451471359280610
+      SoldadoTorreta_7: 5667831572867898923
+      SoldadoTorreta_8: -4426744660788850428
+      SoldadoTorreta_9: -3839216329311974745
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

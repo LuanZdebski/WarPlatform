@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: f2c986c505537dc4e9b7d14ba5f64415
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6840813655726767090
+    second: EnemyTorretaBase_0
+  - first:
+      213: -4713020739516075227
+    second: EnemyTorretaBase_1
+  - first:
+      213: 8222846250466082165
+    second: EnemyTorretaBase_2
+  - first:
+      213: 1495871936744678482
+    second: EnemyTorretaBase_3
+  - first:
+      213: -5567965829531759489
+    second: EnemyTorretaBase_4
+  - first:
+      213: 3782876412280926283
+    second: EnemyTorretaBase_5
+  - first:
+      213: -7052116489960666460
+    second: EnemyTorretaBase_6
+  - first:
+      213: -9147764594133132622
+    second: EnemyTorretaBase_7
+  - first:
+      213: -582089621690180317
+    second: EnemyTorretaBase_8
+  - first:
+      213: 403783928962100160
+    second: EnemyTorretaBase_9
+  - first:
+      213: -6358476116800595466
+    second: EnemyTorretaBase_10
+  - first:
+      213: -3017736714469828138
+    second: EnemyTorretaBase_11
+  - first:
+      213: -6526167642729046394
+    second: EnemyTorretaBase_12
+  - first:
+      213: -4560404483027562418
+    second: EnemyTorretaBase_13
+  - first:
+      213: 4692419875359650433
+    second: EnemyTorretaBase_14
+  - first:
+      213: 2466440773166751448
+    second: EnemyTorretaBase_15
+  - first:
+      213: 8876276219322978469
+    second: EnemyTorretaBase_16
+  - first:
+      213: 4994748232158807867
+    second: EnemyTorretaBase_17
+  - first:
+      213: -706093586660528178
+    second: EnemyTorretaBase_18
+  - first:
+      213: 2732715536331085580
+    second: EnemyTorretaBase_19
+  - first:
+      213: 6425955513780216995
+    second: EnemyTorretaBase_20
+  - first:
+      213: 4155555757943651865
+    second: EnemyTorretaBase_21
+  - first:
+      213: 7384293112585867254
+    second: EnemyTorretaBase_22
+  - first:
+      213: 8934318047911431425
+    second: EnemyTorretaBase_23
+  - first:
+      213: 1792812606552481626
+    second: EnemyTorretaBase_24
+  - first:
+      213: 2330046191817712353
+    second: EnemyTorretaBase_25
+  - first:
+      213: -5555328428432444564
+    second: EnemyTorretaBase_26
+  - first:
+      213: 4036071932863586235
+    second: EnemyTorretaBase_27
+  - first:
+      213: 657491652970329358
+    second: EnemyTorretaBase_28
+  - first:
+      213: 2431832121619265428
+    second: EnemyTorretaBase_29
+  - first:
+      213: -518566151549120815
+    second: EnemyTorretaBase_30
+  - first:
+      213: -3856439515653342083
+    second: EnemyTorretaBase_31
+  - first:
+      213: 2684957469514510193
+    second: EnemyTorretaBase_32
+  - first:
+      213: -396302585787003562
+    second: EnemyTorretaBase_33
+  - first:
+      213: 8148123877051642898
+    second: EnemyTorretaBase_34
+  - first:
+      213: -5559495847686293704
+    second: EnemyTorretaBase_35
+  - first:
+      213: 1765786369393075940
+    second: EnemyTorretaBase_36
+  - first:
+      213: 1249950537637467726
+    second: EnemyTorretaBase_37
+  - first:
+      213: 693143634756270310
+    second: EnemyTorretaBase_38
+  - first:
+      213: -1677884838407152644
+    second: EnemyTorretaBase_39
+  - first:
+      213: 7983071898360625652
+    second: EnemyTorretaBase_40
+  - first:
+      213: -4577149751701212528
+    second: EnemyTorretaBase_41
+  - first:
+      213: -7552264069119066269
+    second: EnemyTorretaBase_42
+  - first:
+      213: -2053407168863920987
+    second: EnemyTorretaBase_43
+  - first:
+      213: 9161371787136689884
+    second: EnemyTorretaBase_44
+  - first:
+      213: -4346366189912235162
+    second: EnemyTorretaBase_45
+  - first:
+      213: -5179747479726135906
+    second: EnemyTorretaBase_46
+  - first:
+      213: -1876322279363286502
+    second: EnemyTorretaBase_47
+  - first:
+      213: -4978744195223567994
+    second: EnemyTorretaBase_48
+  - first:
+      213: -3234703857661081064
+    second: EnemyTorretaBase_49
+  - first:
+      213: -7070547430721520104
+    second: EnemyTorretaBase_50
+  - first:
+      213: 9042730615432245884
+    second: EnemyTorretaBase_51
+  - first:
+      213: 7287140410403203497
+    second: EnemyTorretaBase_52
+  - first:
+      213: -9198969540768118121
+    second: EnemyTorretaBase_53
+  - first:
+      213: 997510205761635895
+    second: EnemyTorretaBase_54
+  - first:
+      213: 4035630199717769912
+    second: EnemyTorretaBase_55
+  - first:
+      213: -5399266924750890374
+    second: EnemyTorretaBase_56
+  - first:
+      213: 3155118528173145094
+    second: EnemyTorretaBase_57
+  - first:
+      213: 7872449880340345929
+    second: EnemyTorretaBase_58
+  - first:
+      213: -1806359536277977314
+    second: EnemyTorretaBase_59
+  - first:
+      213: 6010571571400995803
+    second: EnemyTorretaBase_60
+  - first:
+      213: -82844905166900683
+    second: EnemyTorretaBase_61
+  - first:
+      213: -18756719415944461
+    second: EnemyTorretaBase_62
+  - first:
+      213: -2692322104623095401
+    second: EnemyTorretaBase_63
+  - first:
+      213: 5840434977606998562
+    second: EnemyTorretaBase_64
+  - first:
+      213: 1955802615453599358
+    second: EnemyTorretaBase_65
+  - first:
+      213: -179349608879181722
+    second: EnemyTorretaBase_66
+  - first:
+      213: -7441285143248532811
+    second: EnemyTorretaBase_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 41
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyTorretaBase_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04c3cb693c8011a0800000000000000
+      internalID: -6840813655726767090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523781aab9cf79eb0800000000000000
+      internalID: -4713020739516075227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dfea9291b6d1270800000000000000
+      internalID: 8222846250466082165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_3
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254642bd99762c410800000000000000
+      internalID: 1495871936744678482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_4
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c0f31149c9ab2b0800000000000000
+      internalID: -5567965829531759489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40753fed0a7f7430800000000000000
+      internalID: 3782876412280926283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_6
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa48358a69d12e90800000000000000
+      internalID: -7052116489960666460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_7
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba9ccd819c9c0180800000000000000
+      internalID: -9147764594133132622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d17b7b2900ce7f0800000000000000
+      internalID: -582089621690180317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb2cc318578a9500800000000000000
+      internalID: 403783928962100160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f99b4119a722c7a0800000000000000
+      internalID: -6358476116800595466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d91f546278de16d0800000000000000
+      internalID: -3017736714469828138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e9c762b156e65a0800000000000000
+      internalID: -6526167642729046394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_13
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e401b05e84036b0c0800000000000000
+      internalID: -4560404483027562418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_14
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1827bcfd303de1140800000000000000
+      internalID: 4692419875359650433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_15
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded420c0de8a3220800000000000000
+      internalID: 2466440773166751448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_16
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 123
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a05ef4613ede2b70800000000000000
+      internalID: 8876276219322978469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b370658cd09e05540800000000000000
+      internalID: 4994748232158807867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_18
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfeaecbf937336f0800000000000000
+      internalID: -706093586660528178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07943f3d4e8ce520800000000000000
+      internalID: 2732715536331085580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4255d5e749d2950800000000000000
+      internalID: 6425955513780216995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e7f8cd1ff7ba930800000000000000
+      internalID: 4155555757943651865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_22
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff4b0556774a7660800000000000000
+      internalID: 7384293112585867254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_23
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d4f14bde21dfb70800000000000000
+      internalID: 8934318047911431425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_24
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f1762219951e810800000000000000
+      internalID: 1792812606552481626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_25
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2eb859aacf55020800000000000000
+      internalID: 2330046191817712353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_26
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63b7ac4a3287e2b0800000000000000
+      internalID: -5555328428432444564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_27
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf1246f902030830800000000000000
+      internalID: 4036071932863586235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_28
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05b412cc21ef1900800000000000000
+      internalID: 657491652970329358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_29
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49730822e6a9fb120800000000000000
+      internalID: 2431832121619265428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_30
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de8f5825deadc8f0800000000000000
+      internalID: -518566151549120815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_31
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cf3bb51bc2b7ac0800000000000000
+      internalID: -3856439515653342083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_32
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fa17fc792e24520800000000000000
+      internalID: 2684957469514510193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_33
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 82
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dc89ed5ec008af0800000000000000
+      internalID: -396302585787003562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214ba8dde73f31170800000000000000
+      internalID: 8148123877051642898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83736646bf3b8d2b0800000000000000
+      internalID: -5559495847686293704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_36
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6a6e0f855518810800000000000000
+      internalID: 1765786369393075940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_37
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4690b63467b85110800000000000000
+      internalID: 1249950537637467726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_38
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e878ff967a8e9900800000000000000
+      internalID: 693143634756270310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_39
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb5ab811a4f6b8e0800000000000000
+      internalID: -1677884838407152644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_40
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9303e689199ce60800000000000000
+      internalID: 7983071898360625652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_41
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092f4163d82ba70c0800000000000000
+      internalID: -4577149751701212528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_42
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f363eb7d7f03790800000000000000
+      internalID: -7552264069119066269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_43
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac10a03f05d083e0800000000000000
+      internalID: -2053407168863920987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_44
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd66193f91bb32f70800000000000000
+      internalID: 9161371787136689884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_45
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66363827afa9ea3c0800000000000000
+      internalID: -4346366189912235162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_46
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95e2b45c17dd18b0800000000000000
+      internalID: -5179747479726135906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_47
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a666ef3d6f5f5e0800000000000000
+      internalID: -1876322279363286502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_48
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68149207882f7eab0800000000000000
+      internalID: -4978744195223567994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_49
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a868acaf50c13d0800000000000000
+      internalID: -3234703857661081064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_50
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 41
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81efa48b29e50ed90800000000000000
+      internalID: -7070547430721520104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c727364959b3e7d70800000000000000
+      internalID: 9042730615432245884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_52
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a92a76289f112560800000000000000
+      internalID: 7287140410403203497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_53
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ac0eed0f1b65080800000000000000
+      internalID: -9198969540768118121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_54
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736cf324f3ed7dd00800000000000000
+      internalID: 997510205761635895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b23403f840710830800000000000000
+      internalID: 4035630199717769912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_56
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a15b6a653f115b0800000000000000
+      internalID: -5399266924750890374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_57
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c7308b59b39cb20800000000000000
+      internalID: 3155118528173145094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_58
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944b0c5c47f804d60800000000000000
+      internalID: 7872449880340345929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_59
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17038f72958ee6e0800000000000000
+      internalID: -1806359536277977314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_60
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3fa62bff6d96350800000000000000
+      internalID: 6010571571400995803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_61
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53273186ffca9def0800000000000000
+      internalID: -82844905166900683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_62
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa9f02fcdc5dbff0800000000000000
+      internalID: -18756719415944461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_63
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79122057f43f2aad0800000000000000
+      internalID: -2692322104623095401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_64
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a180e0ba46d0150800000000000000
+      internalID: 5840434977606998562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_65
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7644e0dd18642b10800000000000000
+      internalID: 1955802615453599358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_66
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660b6202b72d28df0800000000000000
+      internalID: -179349608879181722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTorretaBase_67
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 41
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba874c769e3bb890800000000000000
+      internalID: -7441285143248532811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 45b1727798447114e83f94921179bdb0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyTorretaBase_0: -6840813655726767090
+      EnemyTorretaBase_1: -4713020739516075227
+      EnemyTorretaBase_10: -6358476116800595466
+      EnemyTorretaBase_11: -3017736714469828138
+      EnemyTorretaBase_12: -6526167642729046394
+      EnemyTorretaBase_13: -4560404483027562418
+      EnemyTorretaBase_14: 4692419875359650433
+      EnemyTorretaBase_15: 2466440773166751448
+      EnemyTorretaBase_16: 8876276219322978469
+      EnemyTorretaBase_17: 4994748232158807867
+      EnemyTorretaBase_18: -706093586660528178
+      EnemyTorretaBase_19: 2732715536331085580
+      EnemyTorretaBase_2: 8222846250466082165
+      EnemyTorretaBase_20: 6425955513780216995
+      EnemyTorretaBase_21: 4155555757943651865
+      EnemyTorretaBase_22: 7384293112585867254
+      EnemyTorretaBase_23: 8934318047911431425
+      EnemyTorretaBase_24: 1792812606552481626
+      EnemyTorretaBase_25: 2330046191817712353
+      EnemyTorretaBase_26: -5555328428432444564
+      EnemyTorretaBase_27: 4036071932863586235
+      EnemyTorretaBase_28: 657491652970329358
+      EnemyTorretaBase_29: 2431832121619265428
+      EnemyTorretaBase_3: 1495871936744678482
+      EnemyTorretaBase_30: -518566151549120815
+      EnemyTorretaBase_31: -3856439515653342083
+      EnemyTorretaBase_32: 2684957469514510193
+      EnemyTorretaBase_33: -396302585787003562
+      EnemyTorretaBase_34: 8148123877051642898
+      EnemyTorretaBase_35: -5559495847686293704
+      EnemyTorretaBase_36: 1765786369393075940
+      EnemyTorretaBase_37: 1249950537637467726
+      EnemyTorretaBase_38: 693143634756270310
+      EnemyTorretaBase_39: -1677884838407152644
+      EnemyTorretaBase_4: -5567965829531759489
+      EnemyTorretaBase_40: 7983071898360625652
+      EnemyTorretaBase_41: -4577149751701212528
+      EnemyTorretaBase_42: -7552264069119066269
+      EnemyTorretaBase_43: -2053407168863920987
+      EnemyTorretaBase_44: 9161371787136689884
+      EnemyTorretaBase_45: -4346366189912235162
+      EnemyTorretaBase_46: -5179747479726135906
+      EnemyTorretaBase_47: -1876322279363286502
+      EnemyTorretaBase_48: -4978744195223567994
+      EnemyTorretaBase_49: -3234703857661081064
+      EnemyTorretaBase_5: 3782876412280926283
+      EnemyTorretaBase_50: -7070547430721520104
+      EnemyTorretaBase_51: 9042730615432245884
+      EnemyTorretaBase_52: 7287140410403203497
+      EnemyTorretaBase_53: -9198969540768118121
+      EnemyTorretaBase_54: 997510205761635895
+      EnemyTorretaBase_55: 4035630199717769912
+      EnemyTorretaBase_56: -5399266924750890374
+      EnemyTorretaBase_57: 3155118528173145094
+      EnemyTorretaBase_58: 7872449880340345929
+      EnemyTorretaBase_59: -1806359536277977314
+      EnemyTorretaBase_6: -7052116489960666460
+      EnemyTorretaBase_60: 6010571571400995803
+      EnemyTorretaBase_61: -82844905166900683
+      EnemyTorretaBase_62: -18756719415944461
+      EnemyTorretaBase_63: -2692322104623095401
+      EnemyTorretaBase_64: 5840434977606998562
+      EnemyTorretaBase_65: 1955802615453599358
+      EnemyTorretaBase_66: -179349608879181722
+      EnemyTorretaBase_67: -7441285143248532811
+      EnemyTorretaBase_7: -9147764594133132622
+      EnemyTorretaBase_8: -582089621690180317
+      EnemyTorretaBase_9: 403783928962100160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

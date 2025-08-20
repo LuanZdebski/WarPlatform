@@ -1,0 +1,1371 @@
+fileFormatVersion: 2
+guid: f1d2962fd43677c4ab139be6f22ef197
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5171728975412597029
+    second: Torreta_0
+  - first:
+      213: -4155320098416235702
+    second: Torreta_1
+  - first:
+      213: -3297145312317520463
+    second: Torreta_2
+  - first:
+      213: 3550181750090815788
+    second: Torreta_3
+  - first:
+      213: -871049669253890494
+    second: Torreta_4
+  - first:
+      213: -3248451121741277294
+    second: Torreta_5
+  - first:
+      213: -3865266418327980972
+    second: Torreta_6
+  - first:
+      213: 2703265314763883745
+    second: Torreta_7
+  - first:
+      213: 4129698711218947416
+    second: Torreta_8
+  - first:
+      213: -4287302672779838666
+    second: Torreta_9
+  - first:
+      213: -2606081051436872997
+    second: Torreta_10
+  - first:
+      213: 1230233159482495774
+    second: Torreta_11
+  - first:
+      213: -184041111988378914
+    second: Torreta_12
+  - first:
+      213: -5714971066575888910
+    second: Torreta_13
+  - first:
+      213: 4134679930700370395
+    second: Torreta_14
+  - first:
+      213: 8431974485366056267
+    second: Torreta_15
+  - first:
+      213: 2231094240170879075
+    second: Torreta_16
+  - first:
+      213: 1961703059143948894
+    second: Torreta_17
+  - first:
+      213: 8532432462057278442
+    second: Torreta_18
+  - first:
+      213: 5389845269270207236
+    second: Torreta_19
+  - first:
+      213: 8927065652023951500
+    second: Torreta_20
+  - first:
+      213: 7306504764486578193
+    second: Torreta_21
+  - first:
+      213: 589222151454513656
+    second: Torreta_22
+  - first:
+      213: -3931282688626169067
+    second: Torreta_23
+  - first:
+      213: -8710272959912071596
+    second: Torreta_24
+  - first:
+      213: -7279576685822539450
+    second: Torreta_25
+  - first:
+      213: 13473437009744217
+    second: Torreta_26
+  - first:
+      213: 4137779219593184718
+    second: Torreta_27
+  - first:
+      213: 8689185079378410792
+    second: Torreta_28
+  - first:
+      213: 2850268178489402088
+    second: Torreta_29
+  - first:
+      213: 8264803413973152605
+    second: Torreta_30
+  - first:
+      213: 355063010392682633
+    second: Torreta_31
+  - first:
+      213: -2166184279105383801
+    second: Torreta_32
+  - first:
+      213: -7820616190285643156
+    second: Torreta_33
+  - first:
+      213: -7591765929152312137
+    second: Torreta_34
+  - first:
+      213: -8384491300016618928
+    second: Torreta_35
+  - first:
+      213: 2674211873457775405
+    second: Torreta_36
+  - first:
+      213: 5067008989727790095
+    second: Torreta_37
+  - first:
+      213: 2857975817863139274
+    second: Torreta_38
+  - first:
+      213: -1726894560627201682
+    second: Torreta_39
+  - first:
+      213: -3278743674708531934
+    second: Torreta_40
+  - first:
+      213: -992139216063280259
+    second: Torreta_41
+  - first:
+      213: -4362141692428365120
+    second: Torreta_42
+  - first:
+      213: -2138098041293290866
+    second: Torreta_43
+  - first:
+      213: 1481160457051601391
+    second: Torreta_44
+  - first:
+      213: -3480863826591849143
+    second: Torreta_45
+  - first:
+      213: -4136736605321764055
+    second: Torreta_46
+  - first:
+      213: 6817934635430315973
+    second: Torreta_47
+  - first:
+      213: 7161648377846388380
+    second: Torreta_48
+  - first:
+      213: -2628507766170207076
+    second: Torreta_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 41
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Torreta_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52110162a1ca5c740800000000000000
+      internalID: 5171728975412597029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bebd5e2665556c0800000000000000
+      internalID: -4155320098416235702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b54876becf2e32d0800000000000000
+      internalID: -3297145312317520463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_3
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29dc36fd77c44130800000000000000
+      internalID: 3550181750090815788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_4
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e766ad0f869e3f0800000000000000
+      internalID: -871049669253890494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29754627aee2be2d0800000000000000
+      internalID: -3248451121741277294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_6
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 170
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454705deba0db5ac0800000000000000
+      internalID: -3865266418327980972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4c2243b7de38520800000000000000
+      internalID: 2703265314763883745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85508970913af4930800000000000000
+      internalID: 4129698711218947416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bff582fe07084c0800000000000000
+      internalID: -4287302672779838666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda8a31671755dbd0800000000000000
+      internalID: -2606081051436872997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_11
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e135cdd5a8aa21110800000000000000
+      internalID: 1230233159482495774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_12
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed26ddf6597227df0800000000000000
+      internalID: -184041111988378914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_13
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 136
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fddb1b181850b0b0800000000000000
+      internalID: -5714971066575888910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd115519d75516930800000000000000
+      internalID: 4134679930700370395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_15
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45a663be14640570800000000000000
+      internalID: 8431974485366056267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_16
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3682ecdf36076fe10800000000000000
+      internalID: 2231094240170879075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_17
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a721be98e593b10800000000000000
+      internalID: 1961703059143948894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_18
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb8fe21e1a496670800000000000000
+      internalID: 8532432462057278442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b9b2d37b39cca40800000000000000
+      internalID: 5389845269270207236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_20
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 102
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c808a73b9ee43eb70800000000000000
+      internalID: 8927065652023951500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110fbec2f5be56560800000000000000
+      internalID: 7306504764486578193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_22
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9dc37cc665d2800800000000000000
+      internalID: 589222151454513656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b6bc839374179c0800000000000000
+      internalID: -3931282688626169067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e20c754e4ee1780800000000000000
+      internalID: -8710272959912071596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_25
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6490556b29fb9fa90800000000000000
+      internalID: -7279576685822539450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_26
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9519ed2050edf2000800000000000000
+      internalID: 13473437009744217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_27
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec548def6485c6930800000000000000
+      internalID: 4137779219593184718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_28
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d79fbdacf269870800000000000000
+      internalID: 8689185079378410792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_29
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2e5759ecf2e8720800000000000000
+      internalID: 2850268178489402088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_30
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 68
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d533e4c8aea72b270800000000000000
+      internalID: 8264803413973152605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980365f3def6de400800000000000000
+      internalID: 355063010392682633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_32
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78253e500ea20f1e0800000000000000
+      internalID: -2166184279105383801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_33
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c620b55a207977390800000000000000
+      internalID: -7820616190285643156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_34
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc86fe3c11a4a690800000000000000
+      internalID: -7591765929152312137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_35
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0520828e59d44ab80800000000000000
+      internalID: -8384491300016618928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_36
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d232593c785bc1520800000000000000
+      internalID: 2674211873457775405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_37
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f049f6a74d1a15640800000000000000
+      internalID: 5067008989727790095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_38
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf83683dd199a720800000000000000
+      internalID: 2857975817863139274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_39
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69e24deb86d808e0800000000000000
+      internalID: -1726894560627201682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_40
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 34
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2256077dfff8f72d0800000000000000
+      internalID: -3278743674708531934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b40dab3a63b32f0800000000000000
+      internalID: -992139216063280259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_42
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2d2ea0e3f8673c0800000000000000
+      internalID: -4362141692428365120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_43
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8241c9d823f352e0800000000000000
+      internalID: -2138098041293290866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_44
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe97ae196932e8410800000000000000
+      internalID: 1481160457051601391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_45
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9456c78cacc71bfc0800000000000000
+      internalID: -3480863826591849143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923e07e89fb5796c0800000000000000
+      internalID: -4136736605321764055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torreta_47
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c708ae8d6b2e9e50800000000000000
+      internalID: 6817934635430315973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dbc26f557851a4a4b80ee97793829c57
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Torreta_0: 5171728975412597029
+      Torreta_1: -4155320098416235702
+      Torreta_10: -2606081051436872997
+      Torreta_11: 1230233159482495774
+      Torreta_12: -184041111988378914
+      Torreta_13: -5714971066575888910
+      Torreta_14: 4134679930700370395
+      Torreta_15: 8431974485366056267
+      Torreta_16: 2231094240170879075
+      Torreta_17: 1961703059143948894
+      Torreta_18: 8532432462057278442
+      Torreta_19: 5389845269270207236
+      Torreta_2: -3297145312317520463
+      Torreta_20: 8927065652023951500
+      Torreta_21: 7306504764486578193
+      Torreta_22: 589222151454513656
+      Torreta_23: -3931282688626169067
+      Torreta_24: -8710272959912071596
+      Torreta_25: -7279576685822539450
+      Torreta_26: 13473437009744217
+      Torreta_27: 4137779219593184718
+      Torreta_28: 8689185079378410792
+      Torreta_29: 2850268178489402088
+      Torreta_3: 3550181750090815788
+      Torreta_30: 8264803413973152605
+      Torreta_31: 355063010392682633
+      Torreta_32: -2166184279105383801
+      Torreta_33: -7820616190285643156
+      Torreta_34: -7591765929152312137
+      Torreta_35: -8384491300016618928
+      Torreta_36: 2674211873457775405
+      Torreta_37: 5067008989727790095
+      Torreta_38: 2857975817863139274
+      Torreta_39: -1726894560627201682
+      Torreta_4: -871049669253890494
+      Torreta_40: -3278743674708531934
+      Torreta_41: -992139216063280259
+      Torreta_42: -4362141692428365120
+      Torreta_43: -2138098041293290866
+      Torreta_44: 1481160457051601391
+      Torreta_45: -3480863826591849143
+      Torreta_46: -4136736605321764055
+      Torreta_47: 6817934635430315973
+      Torreta_5: -3248451121741277294
+      Torreta_6: -3865266418327980972
+      Torreta_7: 2703265314763883745
+      Torreta_8: 4129698711218947416
+      Torreta_9: -4287302672779838666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
